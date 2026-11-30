@@ -49,6 +49,7 @@ Packet captures for Nyse, organized by protocol and version.
 | [NyseEquities.IntegratedFeedRetransmission.Pillar.v2.5.g][NyseEquities.IntegratedFeedRetransmission.Pillar.v2.5.g] | [Databento][Databento.3] |
 | [NyseEquities.OpenBook.Aggregated.Xdp.v2.1.d][NyseEquities.OpenBook.Aggregated.Xdp.v2.1.d] | [New York Stock Exchange][New.York.Stock.Exchange] |
 | [NyseEquities.OpenBook.Ultra.v2.1.b][NyseEquities.OpenBook.Ultra.v2.1.b] | [New York Stock Exchange][New.York.Stock.Exchange] |
+| [NyseEquities.Trades.Xdp.v2.5.e][NyseEquities.Trades.Xdp.v2.5.e] | [Databento][Databento.2] |
 | [TexasEquities.IntegratedFeed.Pillar.v2.5.g][TexasEquities.IntegratedFeed.Pillar.v2.5.g] | [Databento][Databento.4] |
 | [TexasEquities.IntegratedFeedRefresh.Pillar.v2.5.g][TexasEquities.IntegratedFeedRefresh.Pillar.v2.5.g] | [Databento][Databento.4] |
 
@@ -97,6 +98,7 @@ Packet captures have been collected from publicly available sources. If any info
 [NyseEquities.IntegratedFeedRetransmission.Pillar.v2.5.g]: NyseEquities.IntegratedFeedRetransmission.Pillar.v2.5.g "NyseEquities.IntegratedFeedRetransmission.Pillar.v2.5.g"
 [NyseEquities.OpenBook.Aggregated.Xdp.v2.1.d]: NyseEquities.OpenBook.Aggregated.Xdp.v2.1.d "NyseEquities.OpenBook.Aggregated.Xdp.v2.1.d"
 [NyseEquities.OpenBook.Ultra.v2.1.b]: NyseEquities.OpenBook.Ultra.v2.1.b "NyseEquities.OpenBook.Ultra.v2.1.b"
+[NyseEquities.Trades.Xdp.v2.5.e]: NyseEquities.Trades.Xdp.v2.5.e "NyseEquities.Trades.Xdp.v2.5.e"
 [TexasEquities.IntegratedFeed.Pillar.v2.5.g]: TexasEquities.IntegratedFeed.Pillar.v2.5.g "TexasEquities.IntegratedFeed.Pillar.v2.5.g"
 [TexasEquities.IntegratedFeedRefresh.Pillar.v2.5.g]: TexasEquities.IntegratedFeedRefresh.Pillar.v2.5.g "TexasEquities.IntegratedFeedRefresh.Pillar.v2.5.g"
 [Databento]: https://sample-pcaps-dl.databento.com/xase/20230822/ "Databento"

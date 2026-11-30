@@ -19,6 +19,7 @@ Packet captures for Cboe, organized by protocol and version.
 | [CfeFutures.BinaryOrderEntry.Boe3.v1.0][CfeFutures.BinaryOrderEntry.Boe3.v1.0] | [Issue 69][Issue.69] |
 | [CfeFutures.MulticastDepthOfBook.Pitch.v1.1.12][CfeFutures.MulticastDepthOfBook.Pitch.v1.1.12] | [Databento][Databento] |
 | [CfeFutures.MulticastDepthOfBook.Pitch.v1.1.6][CfeFutures.MulticastDepthOfBook.Pitch.v1.1.6] | [Databento][Databento] |
+| [CfeFutures.MulticastDepthOfBook.Pitch.v1.2.13][CfeFutures.MulticastDepthOfBook.Pitch.v1.2.13] | [Databento][Databento] |
 | [CfeFutures.MulticastTop.Pitch.v1.0.15][CfeFutures.MulticastTop.Pitch.v1.0.15] | [Cboe][Cboe.2] |
 | [EdgaEquities.MulticastDepthOfBook.Pitch.v2.41.29][EdgaEquities.MulticastDepthOfBook.Pitch.v2.41.29] | [Databento][Databento.3] |
 | [EdgxEquities.MulticastDepthOfBook.Pitch.v2.41.29][EdgxEquities.MulticastDepthOfBook.Pitch.v2.41.29] | [Databento][Databento.4] |
@@ -40,6 +41,7 @@ Packet captures have been collected from publicly available sources. If any info
 [CfeFutures.BinaryOrderEntry.Boe3.v1.0]: CfeFutures.BinaryOrderEntry.Boe3.v1.0 "CfeFutures.BinaryOrderEntry.Boe3.v1.0"
 [CfeFutures.MulticastDepthOfBook.Pitch.v1.1.12]: CfeFutures.MulticastDepthOfBook.Pitch.v1.1.12 "CfeFutures.MulticastDepthOfBook.Pitch.v1.1.12"
 [CfeFutures.MulticastDepthOfBook.Pitch.v1.1.6]: CfeFutures.MulticastDepthOfBook.Pitch.v1.1.6 "CfeFutures.MulticastDepthOfBook.Pitch.v1.1.6"
+[CfeFutures.MulticastDepthOfBook.Pitch.v1.2.13]: CfeFutures.MulticastDepthOfBook.Pitch.v1.2.13 "CfeFutures.MulticastDepthOfBook.Pitch.v1.2.13"
 [CfeFutures.MulticastTop.Pitch.v1.0.15]: CfeFutures.MulticastTop.Pitch.v1.0.15 "CfeFutures.MulticastTop.Pitch.v1.0.15"
 [EdgaEquities.MulticastDepthOfBook.Pitch.v2.41.29]: EdgaEquities.MulticastDepthOfBook.Pitch.v2.41.29 "EdgaEquities.MulticastDepthOfBook.Pitch.v2.41.29"
 [EdgxEquities.MulticastDepthOfBook.Pitch.v2.41.29]: EdgxEquities.MulticastDepthOfBook.Pitch.v2.41.29 "EdgxEquities.MulticastDepthOfBook.Pitch.v2.41.29"

@@ -21,6 +21,8 @@ Packet captures for Nasdaq, organized by protocol and version.
 | [NtxEquities.TotalView.Itch.v5.0][NtxEquities.TotalView.Itch.v5.0] | [Databento][Databento] |
 | [PsxEquities.TotalView.Itch.v5.0][PsxEquities.TotalView.Itch.v5.0] | [Databento][Databento] |
 | [Uqdf.Output.Utp.v1.5][Uqdf.Output.Utp.v1.5] | directly from Lseg |
+| [Uqdf.Output.Utp.v3.0.c][Uqdf.Output.Utp.v3.0.c] | [Databento][Databento] |
+| [Utdf.Output.Utp.v3.0.c][Utdf.Output.Utp.v3.0.c] | [Databento][Databento] |
 
 Packet captures have been collected from publicly available sources. If any information is in violation of copyright please let us know and we will remove it.
 
@@ -39,6 +41,8 @@ Packet captures have been collected from publicly available sources. If any info
 [NtxEquities.TotalView.Itch.v5.0]: NtxEquities.TotalView.Itch.v5.0 "NtxEquities.TotalView.Itch.v5.0"
 [PsxEquities.TotalView.Itch.v5.0]: PsxEquities.TotalView.Itch.v5.0 "PsxEquities.TotalView.Itch.v5.0"
 [Uqdf.Output.Utp.v1.5]: Uqdf.Output.Utp.v1.5 "Uqdf.Output.Utp.v1.5"
+[Uqdf.Output.Utp.v3.0.c]: Uqdf.Output.Utp.v3.0.c "Uqdf.Output.Utp.v3.0.c"
+[Utdf.Output.Utp.v3.0.c]: Utdf.Output.Utp.v3.0.c "Utdf.Output.Utp.v3.0.c"
 [Issue.7038]: https://gitlab.com/wireshark/wireshark/-/issues/7038 "Wireshark"
 [Databento]: https://databento.com/pcaps "Databento"
 [Issue.53]: https://github.com/Open-Markets-Initiative/wireshark-lua/issues/53 "Open Markets Initiative"
