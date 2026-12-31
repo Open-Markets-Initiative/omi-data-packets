@@ -4,7 +4,7 @@
 
 Example packet captures of common binary exchange protocols, collected from publicly available production feeds, held one directory deep as Organization/Protocol/Version. Most are single message pcaps named after the message they carry, ready for use as test fixtures.
 
-For every organization and protocol published here: [ReadMe](ReadMe.md "Omi Data Packets ReadMe")
+For every organization and protocol published here: [ReadMe](README.md "Omi Data Packets ReadMe")
 
 ## Helping Users
 
